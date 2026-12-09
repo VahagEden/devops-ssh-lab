@@ -1,0 +1,6 @@
+Operation	Method	Endpoint
+Get all users	GET	/users
+Get a specific user	GET	/users/101
+Create a user	POST	/users
+Update a user	PUT	/users/101
+Delete a user	DELETE	/users/101
